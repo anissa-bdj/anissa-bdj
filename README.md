@@ -1,16 +1,23 @@
-## Hi there 👋
+# Bonjour, moi c'est Anissa ! 👋
 
-<!--
-**anissa-bdj/anissa-bdj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiante en Master 1 Data Science en Santé.
 
-Here are some ideas to get you started:
+💻 Je m'intéresse à la data science, aux statistiques, à la programmation et à l'analyse de données.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies et outils
+
+- R et SAS : analyses statistiques
+- Python : programmation et manipulation de données
+- SQL : bases de données
+- HTML, CSS et JavaScript : développement web
+
+### 🎯 Mes objectifs
+
+- Développer mes compétences en Data Science.
+- Réaliser des projets d'analyse et de visualisation de données.
+- Explorer différents domaines de la programmation.
+- Construire progressivement mon portfolio.
+
+### 📂 Mes projets
+
+*Mes projets seront bientôt disponibles ici !*
